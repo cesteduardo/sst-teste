@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SST Solutions — Toda a sua SST em uma base só</title>
+<meta name="description" content="PGR, PCMSO, ASO, LTCAT, exames, treinamentos e eSocial conectados ao mesmo cadastro. Uma base única para clínicas, consultorias e SESMTs próprios." />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" href="assets/sst-mark.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="SST Solutions — Toda a sua SST em uma base só" />
+<meta property="og:description" content="Você lança uma vez e o documento certo sai pronto — com o responsável técnico no controle." />
+<meta property="og:image" content="assets/sst-mark.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip" href="#form">Ir para o formulário</a>
+
+<!-- ══════════════ NAV ══════════════ -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="SST Solutions — início">
+      <img src="assets/sst-mark.png" alt="" width="28" height="28" />
+      <span><strong>SST</strong> Solutions</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#resolvemos">O que resolvemos</a>
+      <a href="#depoimentos">Quem usa</a>
+      <a href="#faq">Perguntas</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema claro/escuro">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.4M19.2 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1Z"/></svg>
+      </button>
+      <a class="ghost-link" href="#form">Entrar</a>
+      <a class="btn btn-dark btn-sm" href="#form">Falar com especialista <span aria-hidden="true">→</span></a>
+    </div>
+
+    <button class="icon-btn burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#resolvemos">O que resolvemos</a>
+    <a href="#depoimentos">Quem usa</a>
+    <a href="#faq">Perguntas</a>
+    <a class="btn btn-dark" href="#form">Falar com especialista <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+
+<!-- ══════════════ DOBRA 1 — HERO ══════════════ -->
+<section class="hero" id="top">
+  <div class="wash wash-hero" aria-hidden="true"></div>
+
+  <div class="container hero-in">
+    <a class="pill reveal" href="#resolvemos">
+      <b>Novo</b>
+      <span>Eventos de SST do eSocial validados antes do envio</span>
+      <i aria-hidden="true">→</i>
+    </a>
+
+    <h1 class="reveal d1">
+      Toda a sua SST<br />
+      em <span class="grad">uma base só.</span>
+    </h1>
+
+    <p class="lede reveal d2">
+      PGR, PCMSO, ASO, LTCAT, exames, treinamentos e eSocial ligados ao mesmo
+      cadastro. Você lança a informação uma vez e o documento certo sai pronto —
+      com o responsável técnico no controle da decisão.
+    </p>
+
+    <div class="hero-cta reveal d3">
+      <a class="btn btn-soft" href="#resolvemos">Ver como funciona</a>
+      <a class="btn btn-dark" href="#form">Falar com especialista <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="trust reveal d4">
+      <div class="faces" aria-hidden="true">
+        <i style="--c1:#1677ff;--c2:#18bfe8">CM</i>
+        <i style="--c1:#18bfe8;--c2:#3ddad0">RS</i>
+        <i style="--c1:#6d5cf5;--c2:#1677ff">EP</i>
+        <i class="more">+</i>
+      </div>
+      <p>Usado por <b>clínicas de medicina ocupacional, consultorias e SESMTs próprios</b></p>
+    </div>
+  </div>
+
+  <!-- Mockup do painel -->
+  <div class="container">
+    <div class="mock reveal d5" role="img" aria-label="Painel da plataforma SST Solutions mostrando indicadores, documentos a vencer e agenda de exames">
+      <div class="mock-side">
+        <div class="ms-brand"><img src="assets/sst-mark.png" alt="" width="18" height="18" /><span>SST Solutions</span></div>
+        <div class="ms-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Buscar</span><kbd>⌘K</kbd></div>
+        <p class="ms-label">Gestão</p>
+        <div class="ms-item on"><span class="dot"></span>Visão geral</div>
+        <div class="ms-item"><span class="dot"></span>Empresas <b>24</b></div>
+        <div class="ms-item"><span class="dot"></span>Trabalhadores</div>
+        <div class="ms-item"><span class="dot"></span>GHE e riscos</div>
+        <div class="ms-item"><span class="dot"></span>Documentos <i class="warn"></i></div>
+        <p class="ms-label">Operação</p>
+        <div class="ms-item"><span class="dot"></span>Agenda de exames</div>
+        <div class="ms-item"><span class="dot"></span>Treinamentos</div>
+        <div class="ms-item"><span class="dot"></span>eSocial</div>
+      </div>
+
+      <div class="mock-main">
+        <div class="mm-top">
+          <div class="mm-crumb">SST Solutions <b>/</b> <strong>Visão geral</strong></div>
+          <div class="mm-top-r">
+            <span class="chip live"><i></i> Sincronizado</span>
+            <span class="mm-avatar">ES</span>
+          </div>
+        </div>
+
+        <div class="mm-body">
+          <div class="kpis">
+            <div class="kpi">
+              <p>Empresas ativas</p>
+              <strong>24</strong>
+              <small class="up">↗ 8,2% no mês</small>
+            </div>
+            <div class="kpi">
+              <p>Trabalhadores</p>
+              <strong>1.842</strong>
+              <small class="up">↗ 205 novos</small>
+            </div>
+            <div class="kpi warn">
+              <p>Documentos a vencer</p>
+              <strong>18</strong>
+              <small class="alert">próximos 30 dias</small>
+            </div>
+            <div class="kpi">
+              <p>eSocial aceito</p>
+              <strong>99,4%</strong>
+              <small class="up">1.204 eventos</small>
+            </div>
+          </div>
+
+          <div class="mm-grid">
+            <div class="card chart-card">
+              <div class="card-h">
+                <div><strong>Exames ocupacionais</strong><small>Realizados por semana</small></div>
+                <div class="seg"><span class="on">12s</span><span>6m</span><span>1a</span></div>
+              </div>
+              <div class="chart">
+                <svg viewBox="0 0 520 150" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="var(--brand)" stop-opacity=".26"/>
+                      <stop offset="100%" stop-color="var(--brand)" stop-opacity="0"/>
+                    </linearGradient>
+                    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#1677ff"/>
+                      <stop offset="100%" stop-color="#18bfe8"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="area" d="M0,118 C40,112 60,96 96,92 C132,88 150,104 190,96 C230,88 250,66 292,62 C334,58 352,72 392,58 C432,44 452,28 520,20 L520,150 L0,150 Z" fill="url(#ar)"/>
+                  <path class="line" d="M0,118 C40,112 60,96 96,92 C132,88 150,104 190,96 C230,88 250,66 292,62 C334,58 352,72 392,58 C432,44 452,28 520,20" stroke="url(#ln)"/>
+                </svg>
+                <div class="chart-x"><span>Jun</span><span>Jul</span><span>Ago</span><span>Set</span><span>Out</span></div>
+              </div>
+              <div class="card-f">
+                <span><i class="sw"></i> ASO emitidos</span>
+                <strong>3.418 <small>no período</small></strong>
+              </div>
+            </div>
+
+            <div class="card list-card">
+              <div class="card-h"><div><strong>Vencimentos</strong><small>Ação necessária</small></div></div>
+              <div class="row"><span class="date red"><b>14</b>AGO</span><div><strong>PCMSO — Horizonte Ind.</strong><small>Vence em 2 dias</small></div><span class="tag red">Urgente</span></div>
+              <div class="row"><span class="date amb"><b>21</b>AGO</span><div><strong>ASO periódico · 34 trab.</strong><small>Setor Produção</small></div><span class="tag amb">Agendar</span></div>
+              <div class="row"><span class="date blu"><b>03</b>SET</span><div><strong>PGR — Metalpar</strong><small>Revisão anual</small></div><span class="tag neu">Revisar</span></div>
+              <div class="row"><span class="date blu"><b>09</b>SET</span><div><strong>NR-35 · Trabalho em altura</strong><small>12 reciclagens</small></div><span class="tag neu">Treinar</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ DOBRA 2 — O QUE RESOLVEMOS + DEPOIMENTOS ══════════════ -->
+<section class="proof" id="resolvemos">
+  <div class="wash wash-proof" aria-hidden="true"></div>
+  <div class="container">
+
+    <div class="stats reveal">
+      <div><strong>1×</strong><span>o mesmo dado, cadastrado uma única vez</span></div>
+      <div><strong>18h</strong><span>devolvidas por mês à equipe técnica</span></div>
+      <div><strong>99,4%</strong><span>de eventos aceitos no eSocial</span></div>
+      <div><strong>24/7</strong><span>trilha de auditoria de quem assinou o quê</span></div>
+    </div>
+
+    <p class="eyebrow reveal">O QUE RESOLVEMOS</p>
+    <h2 class="reveal">Menos planilha,<br />mais responsabilidade técnica.</h2>
+    <p class="sub reveal">O que muda na rotina de quem já migrou para uma base única.</p>
+
+    <div class="split">
+      <!-- coluna esquerda: problemas resolvidos -->
+      <div class="solve">
+        <article class="solve-item reveal">
+          <span class="num">01</span>
+          <h3>O mesmo cadastro, três vezes</h3>
+          <p>
+            Empresa, estabelecimento, setor, GHE, função e trabalhador vivem em
+            uma estrutura só. Vincular alguém a uma função já sugere os riscos,
+            os controles e o programa médico vigentes — por referência, não por
+            cópia solta.
+          </p>
+        </article>
+
+        <article class="solve-item reveal">
+          <span class="num">02</span>
+          <h3>Documento vencido descoberto tarde</h3>
+          <p>
+            PGR, PCMSO, ASO, ficha de EPI e reciclagem de treinamento entram na
+            mesma agenda. O sistema avisa antes do prazo, por empresa e por
+            responsável, em vez de você descobrir na auditoria.
+          </p>
+        </article>
+
+        <article class="solve-item reveal">
+          <span class="num">03</span>
+          <h3>eSocial devolvendo evento com erro</h3>
+          <p>
+            Os eventos de SST são validados contra o cadastro antes do envio.
+            Cada versão fica registrada: o que estava vigente naquela data,
+            quem revisou e quem assinou.
+          </p>
+        </article>
+      </div>
+
+      <!-- coluna direita: depoimentos -->
+      <div class="quotes" id="depoimentos">
+        <figure class="quote tint-a reveal">
+          <div class="q-head">
+            <span class="q-av" style="--c1:#1677ff;--c2:#18bfe8">CM</span>
+            <div><strong>Camila Moraes</strong><small>Diretora técnica · Clínica ocupacional</small></div>
+          </div>
+          <blockquote>
+            Paramos de digitar o mesmo trabalhador em três telas. O ASO sai do
+            agendamento com o exame já vinculado, e a conclusão continua sendo
+            minha — só que sem a papelada no meio.
+          </blockquote>
+          <figcaption>Migrou de 2 sistemas · 1.100 exames/mês</figcaption>
+        </figure>
+
+        <figure class="quote tint-b reveal">
+          <div class="q-head">
+            <span class="q-av" style="--c1:#6d5cf5;--c2:#1677ff">RS</span>
+            <div><strong>Rafael Santos</strong><small>Eng. de Segurança · Consultoria SST</small></div>
+          </div>
+          <blockquote>
+            Atendo 19 clientes na mesma conta. Revisar o PGR de um deles deixou
+            de ser um dia de trabalho e virou uma tarde.
+          </blockquote>
+        </figure>
+
+        <figure class="quote tint-c reveal">
+          <div class="q-head">
+            <span class="q-av" style="--c1:#18bfe8;--c2:#3ddad0">EP</span>
+            <div><strong>Eliane Prado</strong><small>Coord. de SESMT próprio · Indústria</small></div>
+          </div>
+          <blockquote>
+            O evento do eSocial travava e a gente só descobria depois da
+            rejeição. Agora o erro aparece antes do envio.
+          </blockquote>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ DOBRA 3 — FORMULÁRIO ══════════════ -->
+<section class="cta" id="form">
+  <div class="wash wash-cta" aria-hidden="true"></div>
+  <div class="container cta-in">
+
+    <div class="cta-copy">
+      <p class="eyebrow reveal">FALE COM UM ESPECIALISTA</p>
+      <h2 class="reveal">Veja a plataforma<br /><span class="grad">com os seus dados.</span></h2>
+      <p class="sub reveal">
+        Nada de demonstração genérica. Traga uma empresa real da sua carteira e
+        mostramos como ficaria a estrutura de GHE, os vencimentos e os eventos
+        do eSocial dela.
+      </p>
+
+      <ul class="checks reveal">
+        <li><i aria-hidden="true"></i><div><strong>Implantação assistida</strong><span>Migramos seus cadastros e documentos com você.</span></div></li>
+        <li><i aria-hidden="true"></i><div><strong>O técnico continua no comando</strong><span>Toda conclusão passa por revisão e assinatura do responsável.</span></div></li>
+        <li><i aria-hidden="true"></i><div><strong>Multiempresa desde o primeiro dia</strong><span>Uma conta, quantos clientes a sua operação tiver.</span></div></li>
+        <li><i aria-hidden="true"></i><div><strong>Conformidade com a LGPD</strong><span>Trilha de auditoria, backup e controle de acesso por perfil.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="form-wrap reveal">
+      <form class="form" id="leadForm" novalidate>
+        <h3>Solicitar demonstração</h3>
+        <p class="form-sub">Resposta em até 1 dia útil. Sem compromisso.</p>
+
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar" required />
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">E-mail corporativo</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required />
+          <small class="err"></small>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="tel">WhatsApp</label>
+            <input id="tel" name="telefone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(00) 00000-0000" required />
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <label for="empresa">Empresa</label>
+            <input id="empresa" name="empresa" type="text" autocomplete="organization" placeholder="Razão social" required />
+            <small class="err"></small>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="perfil">Seu perfil</label>
+            <select id="perfil" name="perfil" required>
+              <option value="" selected disabled>Selecione</option>
+              <option>Clínica de medicina ocupacional</option>
+              <option>Consultoria / prestador de SST</option>
+              <option>Empresa com SESMT próprio</option>
+              <option>Técnico ou engenheiro autônomo</option>
+              <option>Outro</option>
+            </select>
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <label for="porte">Trabalhadores atendidos</label>
+            <select id="porte" name="porte" required>
+              <option value="" selected disabled>Selecione</option>
+              <option>Até 200</option>
+              <option>201 a 1.000</option>
+              <option>1.001 a 5.000</option>
+              <option>Mais de 5.000</option>
+            </select>
+            <small class="err"></small>
+          </div>
+        </div>
+
+        <button class="btn btn-dark btn-block" type="submit" id="submitBtn">
+          <span class="lbl">Quero ver a plataforma <span aria-hidden="true">→</span></span>
+          <span class="spin" aria-hidden="true"></span>
+        </button>
+
+        <p class="form-foot">
+          Ao enviar você concorda em ser contatado sobre a SST Solutions.
+          Seus dados não são compartilhados com terceiros.
+        </p>
+      </form>
+
+      <div class="form-done" id="formDone" hidden>
+        <span class="done-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></svg>
+        </span>
+        <h3 tabindex="-1">Recebemos o seu contato.</h3>
+        <p>Um especialista responde em até <b>1 dia útil</b> no WhatsApp e no e-mail que você informou.</p>
+        <button class="btn btn-soft" type="button" id="againBtn">Enviar outro contato</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ DOBRA 4 — FAQ ══════════════ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-head">
+      <p class="eyebrow reveal">PERGUNTAS FREQUENTES</p>
+      <h2 class="reveal">Antes de você<br />perguntar.</h2>
+      <p class="sub reveal">Não achou o que precisava? <a href="#form">Fale com o time</a>.</p>
+    </div>
+
+    <div class="faq-list reveal">
+      <details class="qa">
+        <summary><span>A plataforma substitui o responsável técnico?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-body"><p>
+          Não, e esse é um princípio do produto. Conclusão médica, caracterização
+          de insalubridade e periculosidade, enquadramento para aposentadoria
+          especial e qualquer decisão legal exigem revisão, justificativa e
+          assinatura do profissional habilitado. A plataforma reúne a informação,
+          sinaliza inconsistências e elimina o trabalho manual — a decisão técnica
+          continua sendo de quem tem responsabilidade sobre ela.
+        </p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>Vocês migram os dados do meu sistema atual?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-body"><p>
+          Sim. A implantação é assistida: mapeamos empresas, estabelecimentos,
+          setores, funções, trabalhadores e o histórico de exames e documentos.
+          Importamos planilhas e as exportações mais comuns do mercado, e
+          validamos a base com você antes de virar a chave.
+        </p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>Atende clínica e empresa com SESMT próprio na mesma conta?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-body"><p>
+          Sim. O sistema é multiempresa por natureza. Consultorias e clínicas
+          operam a carteira inteira em um único acesso, com permissão por perfil,
+          e cada empresa-cliente pode ter o próprio login para acompanhar
+          trabalhadores, exames e documentos sem enxergar as demais.
+        </p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>Como funcionam os eventos de SST do eSocial?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-body"><p>
+          Os eventos S-2210, S-2220 e S-2240 são montados a partir do próprio
+          cadastro — sem redigitação — e validados antes do envio. Se algo estiver
+          faltando, o erro aparece na tela e não na rejeição. Cada envio guarda a
+          versão do que estava vigente naquela data, com o histórico de quem
+          revisou e assinou.
+        </p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>Os documentos saem prontos para assinar?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-body"><p>
+          PGR, PCMSO, LTCAT, ASO, ordem de serviço e ficha de EPI são gerados a
+          partir da base única, já com os riscos, controles e dados do
+          trabalhador preenchidos. O responsável técnico revisa, ajusta o que for
+          necessário e assina — com registro de versão e data.
+        </p></div>
+      </details>
+
+      <details class="qa">
+        <summary><span>Meus dados e os dos trabalhadores estão seguros?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-body"><p>
+          Dados de saúde ocupacional são sensíveis e tratados como tal: acesso por
+          perfil, trilha de auditoria de todas as alterações, criptografia em
+          trânsito e em repouso e rotina de backup. O tratamento segue a LGPD, e
+          você mantém o controle sobre exportação e exclusão da sua base.
+        </p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="foot">
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <img src="assets/sst-mark.png" alt="" width="26" height="26" />
+          <span><strong>SST</strong> Solutions</span>
+        </a>
+        <p>Gestão integrada de saúde e segurança do trabalho, em uma base única.</p>
+      </div>
+
+      <nav class="foot-cols" aria-label="Links do rodapé">
+        <div>
+          <h4>Plataforma</h4>
+          <a href="#resolvemos">O que resolvemos</a>
+          <a href="#depoimentos">Quem usa</a>
+          <a href="#form">Demonstração</a>
+        </div>
+        <div>
+          <h4>Empresa</h4>
+          <a href="#top">Sobre</a>
+          <a href="#form">Contato</a>
+          <a href="#faq">Suporte</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#faq">Privacidade</a>
+          <a href="#faq">Termos de uso</a>
+          <a href="#faq">LGPD</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="foot-bot">
+      <small>© 2026 SST Solutions. Todos os direitos reservados.</small>
+      <small class="foot-note">As decisões técnicas e legais permanecem sob responsabilidade de profissionais habilitados.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
